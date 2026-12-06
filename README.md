@@ -13,5 +13,3 @@
   <img width="100%" src="./assets/streak.svg" alt="近一年贡献总数、当前和最长连续贡献天数"><br>
   <img width="100%" src="./assets/contributions.svg" alt="最近 52 周的贡献趋势">
 </p>
-
-**Android 渲染器**　[插件打包源码](https://github.com/FireworkSky/tML-Pocket-Renderer-Plugins) · [Gradle 模块清单](https://github.com/FireworkSky/tML-Pocket-Renderer-Plugins/blob/main/settings.gradle.kts) · [构建说明](https://github.com/FireworkSky/tML-Pocket-Renderer-Plugins#readme)
