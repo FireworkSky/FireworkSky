@@ -1,15 +1,16 @@
-# FireworkSky
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-sky.png">
+  <img src="./assets/night-sky.gif" width="100%" alt="FireworkSky，夜色中的山脊与烟花">
+</picture>
 
-我在做 [tML Pocket Launcher](https://github.com/FireworkSky/tML-Pocket-Launcher)，想让喜欢《泰拉瑞亚》模组的玩家也能在 Android 上用手指玩。从虚拟摇杆的位置，到不同 GPU 怎么画出游戏的第一帧，都是这个项目要解决的问题。
+## 你好，我是 FireworkSky 👋
 
-<a href="https://github.com/FireworkSky/tML-Pocket-Launcher"><img src="https://raw.githubusercontent.com/FireworkSky/tML-Pocket-Launcher/main/docs/branding/tml-pocket-launcher/current/readme-banner.svg" width="100%" alt="tML Pocket Launcher 项目主页" /></a>
+我喜欢折腾游戏移植和开源工具。一款桌面游戏到了手机上，手指怎么代替鼠标，不同 GPU 怎么画出同一帧？这些问题，也是我翻源码和做实验的起点。
 
-<p align="center"><a href="https://github.com/FireworkSky/tML-Pocket-Launcher/releases/latest"><strong>下载 Android 版</strong></a>　·　<a href="https://github.com/FireworkSky/tML-Pocket-Launcher/blob/main/README.zh-CN.md">中文使用说明</a>　·　<a href="https://github.com/FireworkSky/tML-Pocket-Launcher">启动器源码</a></p>
+| 我在折腾什么 | 从哪里看起 |
+| :--- | :--- |
+| 🎮 **游戏与模组** | [tML Pocket Launcher](https://github.com/FireworkSky/tML-Pocket-Launcher) · 在 Android 上启动 tModLoader，用触屏玩模组。 |
+| 🧩 **跨平台移植** | [FNA-ANDROID](https://github.com/FireworkSky/FNA-ANDROID) · 从一个最小游戏看 C#、CoreCLR 和 SDL2 如何在 Android 上配合。 |
+| ⚙️ **日常自动化** | [gitee-sync](https://github.com/FireworkSky/gitee-sync) · 我收藏的开源项目分叉，用 GitHub Actions 在 Gitee 和 GitHub 之间同步仓库。 |
 
-## 启动器是怎么工作的？
-
-| 如果你对这些感兴趣 | 可以从这里开始 |
-| --- | --- |
-| **触控** · 手指怎么控制角色、选中物品？ | [tML Pocket Mods](https://github.com/FireworkSky/tML-Pocket-Mods) 里的 MobileJoystick 是启动器内置的移动端操控模组。 |
-| **渲染** · 为什么同一部手机能换不同的图形后端？ | [tML Pocket Renderers](https://github.com/FireworkSky/tML-Pocket-Renderers) 提供 ARM64 渲染器插件，也记录了不同驱动下的实机测试结果。 |
-| **适配** · 桌面版 tModLoader 怎么接上 Android？ | [tML Pocket Patches](https://github.com/FireworkSky/tML-Pocket-Patches) 收录了触摸输入、全屏显示和帧率控制等适配补丁。 |
+[浏览我的全部公开仓库 →](https://github.com/FireworkSky?tab=repositories)
